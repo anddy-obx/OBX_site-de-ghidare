@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OBX • Emergency Hamburg RP</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --card: #181b24;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --blue: #2563eb;
+      --red: #ef4444;
+      --border: rgba(255, 255, 255, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1050px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 70px 20px;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, rgba(37,99,235,0.14), rgba(239,68,68,0.08), transparent);
+    }
+
+    .hero h1 {
+      font-size: 2.6rem;
+      margin-bottom: 14px;
+      letter-spacing: 1px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 650px;
+      margin: 0 auto 28px;
+      font-size: 1.05rem;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 26px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--blue);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: #1d4ed8;
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--red);
+      color: #fca5a5;
+    }
+
+    h2 {
+      font-size: 1.7rem;
+      margin-bottom: 18px;
+    }
+
+    .section {
+      margin-bottom: 50px;
+    }
+
+    .box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <h1>OBX • EMERGENCY HAMBURG RP</h1>
+    <p>
+      Experiența de roleplay românesc în Emergency Hamburg. Sesiuni organizate,
+      sistem bot personalizat și o comunitate activă pregătită de intervenție.
+    </p>
+    <div class="btn-group">
+      <a class="btn btn-primary" href="LINKUL_TAU_DE_DISCORD" target="_blank">Intră pe Discord</a>
+      <a class="btn btn-secondary" href="#departamente">Vezi Departamentele</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h2>Despre Server</h2>
+      <div class="box">
+        OBX este o comunitate dedicată jocului Emergency Hamburg, construită pentru
+        jucătorii care caută sesiuni de roleplay organizate, reguli clare și un staff
+        implicat. Prin sistemele noastre de pe Discord și patrulele coordonate,
+        oferim o experiență plăcută atât pentru unitățile de urgență, cât și pentru civili.
+      </div>
+    </section>
+
+    <section class="section" id="departamente">
+      <h2>Departamente</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>🚓 Polizei</h3>
+          <p>
+            Patrule pe străzile din Hamburg, controale în trafic, amenzi prin bot și
+            intervenții la jafuri sau urmăriri.
+          </p>
+        </div>
+        <div class="card">
+          <h3>🚒 Feuerwehr</h3>
+          <p>
+            Intervenții la incendii, accidente rutiere și situații de urgență alături
+            de celelalte servicii.
+          </p>
+        </div>
+        <div class="card">
+          <h3>🚑 Rettungsdienst</h3>
+          <p>
+            Primul ajutor, îngrijiri medicale și resuscitări în timpul sesiunilor
+            de roleplay.
+          </p>
+        </div>
+        <div class="card">
+          <h3>🔧 ADAC & Civili</h3>
+          <p>
+            Asistență rutieră și tractări cu ADAC, sau activități și povești libere
+            ca civil în oraș.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Cum intri pe server</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>1. Intră pe Discord</h3>
+          <p>Apasă pe butonul de Discord și alătură-te comunității OBX.</p>
+        </div>
+        <div class="card">
+          <h3>2. Verifică canalele</h3>
+          <p>Citește regulamentul, ia-ți rolurile și urmărește anunțurile.</p>
+        </div>
+        <div class="card">
+          <h3>3. Folosește !cod</h3>
+          <p>Când începe o sesiune, verifică codul serverului și intră pe teren.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 OBX • Emergency Hamburg RP Community. Toate drepturile rezervate.
+  </footer>
+</body>
+</html>
